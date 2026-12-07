@@ -1,4 +1,4 @@
-// added commits lower line 26
+// added comments line 26.
 
 const userInput = "   Hello World!   ";
 console.log("Original input:");
